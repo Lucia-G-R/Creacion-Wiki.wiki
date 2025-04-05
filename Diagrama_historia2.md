@@ -13,7 +13,7 @@ C --> C3[Alma – Desarrolladora];
 C --> C4[Leire – Desarrolladora];
 
 %% Colores
-style A fill:#BDBDBD,stroke:#BDBDBD,stroke-width:2px       
+style A fill:#1976D2,stroke:#1976D2,stroke-width:2px    
 style B fill:#66BB6A,stroke:#66BB6A,stroke-width:2px         
 style B1 fill:#66BB6A,stroke:#66BB6A,stroke-width:2px
 style B2 fill:#66BB6A,stroke:#66BB6A,stroke-width:2px
