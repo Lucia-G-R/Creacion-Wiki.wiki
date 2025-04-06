@@ -31,7 +31,7 @@ style D3 fill:#FFEBEE,stroke:#FFCDD2,stroke-width:2px
 
 
 
-```mermaid
+
 graph TD;
 A[Planificación del Sprint] --> B[Realizar la reunión de planificación del Sprint];
 A --> C[Definir el objetivo del Sprint y seleccionar historias de usuario];
