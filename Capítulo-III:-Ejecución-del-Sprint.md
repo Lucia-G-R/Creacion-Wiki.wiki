@@ -1,4 +1,4 @@
-Este Epic reúne todas las actividades necesarias para establecer y simular el ciclo Scrum en Jira. Su objetivo principal es configurar los **roles, artefactos, herramientas y procesos clave** para trabajar eficazmente con esta metodología.
+Este Epic reúne todas las actividades necesarias para realizar la ejecución del Sprint en Jira. Su objetivo principal es configurar los **organizar el scrum diario, actualizar la pila de Sprint identificar y solucionar problemas y monitorizar el avance** para trabajar eficazmente con esta metodología.
 
 Durante este proceso se han definido las bases del trabajo colaborativo, permitiendo que el equipo esté alineado y enfocado en la entrega continua de valor.
 
