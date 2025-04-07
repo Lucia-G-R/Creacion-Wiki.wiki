@@ -1,8 +1,8 @@
 Este Epic reúne todas las actividades necesarias para realizar la ejecución del Sprint en Jira. Su objetivo principal es configurar los **organizar el scrum diario, actualizar la pila de Sprint identificar y solucionar problemas y monitorizar el avance** para trabajar eficazmente con esta metodología.
 
-Durante este proceso se han definido las bases del trabajo colaborativo, permitiendo que el equipo esté alineado y enfocado en la entrega continua de valor.
+La **ejecución del Sprint es la fase en la que el equipo de Scrum trabaja activamente para alcanzar los objetivos definidos en el Sprint. El Scrum Master es responsable de garantizar que el equipo esté alineado**, que los impedimentos sean resueltos rápidamente y que el progreso se supervise de manera eficiente. Durante este proceso, se realizan actividades clave como el Daily Scrum, la actualización de la Pila del Sprint, la resolución de bloqueos y el seguimiento del progreso con métricas visuales.
 
-Hemos creado varias **historias de usuario**: **"Asignación de Roles en el Equipo"**, **"Gestión de los Artefactos en Scrum"** y **"Configurar herramientas para la gestión visual"**, cada una de ellas desglosada en **tareas** específicas para su implementación.
+
 ***
 
 ## **Actualización diaria de la Pila del Sprint**
