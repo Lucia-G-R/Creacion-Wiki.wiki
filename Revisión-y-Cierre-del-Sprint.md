@@ -1,4 +1,4 @@
-#Realizar la Revisión del Sprint
+# Realizar la Revisión del Sprint
 ##Programar la reunión de Revisión del Sprint en el calendario
 ##Preparar la lista de historias de usuario completadas
 ##Enviar invitaciones a los interesados
