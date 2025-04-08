@@ -1,6 +1,6 @@
 ```mermaid
 graph TD;
-A[Ciclo Scrum] --> B[Actualización diaria de la Pila de Sprint];
+A[Ejecución del Sprint] --> B[Actualización diaria de la Pila de Sprint];
 A --> C[Monitorizar el avance con gráficos Burn Down Chart para visualizar el progreso];
 A --> D[Identificar y solucionar impedimentos para garantizar el flujo de trabajo];
 
