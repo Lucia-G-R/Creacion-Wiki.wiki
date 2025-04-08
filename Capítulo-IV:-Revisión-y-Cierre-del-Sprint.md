@@ -42,24 +42,28 @@ Modificar el backlog y priorizar historias de usuario según los aprendizajes de
 ```mermaid
 graph TD;
 A[Revisión y Cierre del Sprint] --> B[Realizar la Revisión del Sprint];
-A --> C[Definir el objetivo del Sprint y seleccionar historias de usuario];
-A --> D[Asignar tareas y estimarlas utilizando técnicas como Planning Poker];
-A --> E[Desglosar historias de usuario en tareas más pequeñas];
+A --> C[Demostrar el Incremento Desarrollado];
+A --> D[Realizar la Retrospectiva del Sprint];
+A --> E[Documentar Mejoras y Ajustar la Planificación Futura];
 
-B --> B1[];
-B --> B2[];
-B --> B3[];
+B --> B1[Programar la reunión de Revisión del Sprint en el calendario];
+B --> B2[Preparar la lista de historias de usuario completadas];
+B --> B3[Enviar invitaciones a los interesados];
+B --> B4[Realizar la reunión y documentar feedback];
 
-C --> C1[Revisar prioridades con el Product Owner];
-C --> C2[Seleccionar historias de usuario para el Sprint];
-C --> C3[Registrar las historias de usuario seleccionadas en Jira]
+C --> C1[Configurar un ambiente de demostración];
+C --> C2[Ejecutar pruebas para verificar que todo funciona correctamente];
+C --> C3[Presentar las funcionalidades terminadas a los interesados]
+C --> C4[Documentar las observaciones recibidas]
 
-D --> D1[Identificar las acciones necesarias para cada historia de usuario];
-D --> D2[Crear tareas en Jira y asignarlas a los responsables];
-D --> D3[Estimar el esfuerzo de cada tarea con Planning Poker];
+D --> D1[Elegir el formato de la retrospectiva];
+D --> D2[Facilitar la reunión de retrospectiva];
+D --> D3[Documentar los resultados de la retrospectiva];
+D --> D4[Crear tickets en Jira con las mejoras propuestas];
 
-E --> E1[Distribuir las tareas entre los miembros del equipo ];
-E --> E2[Actualizar el Sprint Backlog con tareas responsables ];
+E --> E1[Registrar los aprendizajes y mejoras en Confluence];
+E --> E2[Crear tareas en Jira para implementar mejoras ];
+E --> E3[Ajustar la planificación del siguiente Sprint ];
 
 %% Colores
 style A fill:#81D4FA,stroke:#0288D1,stroke-width:2px
