@@ -1,18 +1,17 @@
 ```mermaid
 graph TD;
-A[Ciclo Scrum] --> B[Gestión de los Artefactos en Scrum];
-A --> C[Asignación de Roles en el Equipo];
-A --> D[Configurar herramientas para la gestión visual];
+A[Ciclo Scrum] --> B[Actualización diaria de la Pila de Sprint];
+A --> C[Monitorizar el avance con gráficos Burn Down Chart para visualizar el progreso];
+A --> D[Identificar y solucionar impedimentos para garantizar el flujo de trabajo];
 
-B --> B1[Creación de Pila del Producto];
-B --> B2[Creación de Pila del Sprint];
-B --> B3[Creación del Incremento];
+B --> B1[Configurar y programar el Dialy Scrum en el calendario.];
+B --> B2[Actualizar la pila Pila de Sprint en Jira al finalizar cada reunión diaria];
 
-C --> C1[Definición y Descripción de Roles en Scrum];
-C --> C2[Asignación de roles];
+C --> C1[Generar y analizar el Burn Down Chart cada día];
 
-D --> D1[Configurar un tablero de Scrum en Jira];
-D --> D2[Definir columnas del tablero];
+
+D --> D1[Registrar y hacer seguimiento a los impedimentos identificados];
+D --> D2[Escalar bloques que requieran intervención de otros equipos];
 D --> D3[Explorar herramientas adicionales];
 
 %% Colores
