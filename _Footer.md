@@ -21,11 +21,9 @@ style C fill:#FFF59D,stroke:#FBC02D,stroke-width:2px
 style D fill:#FFCDD2,stroke:#D32F2F,stroke-width:2px
 style B1 fill:#C8E6C9,stroke:#A5D6A7,stroke-width:2px
 style B2 fill:#C8E6C9,stroke:#A5D6A7,stroke-width:2px
-style B3 fill:#C8E6C9,stroke:#A5D6A7,stroke-width:2px
 style C1 fill:#FFF9C4,stroke:#FFF59D,stroke-width:2px
-style C2 fill:#FFF9C4,stroke:#FFF59D,stroke-width:2px
 style D1 fill:#FFEBEE,stroke:#FFCDD2,stroke-width:2px
 style D2 fill:#FFEBEE,stroke:#FFCDD2,stroke-width:2px
-style D3 fill:#FFEBEE,stroke:#FFCDD2,stroke-width:2px
+
 
 
