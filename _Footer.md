@@ -12,7 +12,7 @@ C --> C1[Generar y analizar el Burn Down Chart cada día];
 
 D --> D1[Registrar y hacer seguimiento a los impedimentos identificados];
 D --> D2[Escalar bloques que requieran intervención de otros equipos];
-D --> D3[Explorar herramientas adicionales];
+
 
 %% Colores
 style A fill:#81D4FA,stroke:#0288D1,stroke-width:2px
