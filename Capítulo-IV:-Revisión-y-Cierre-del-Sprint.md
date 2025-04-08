@@ -46,9 +46,9 @@ A --> C[Definir el objetivo del Sprint y seleccionar historias de usuario];
 A --> D[Asignar tareas y estimarlas utilizando técnicas como Planning Poker];
 A --> E[Desglosar historias de usuario en tareas más pequeñas];
 
-B --> B1[Preparar agenda de la reunión];
-B --> B2[Confirmar asistencia del equipo Scrum];
-B --> B3[Definir tiempo estimado de la reunión];
+B --> B1[];
+B --> B2[];
+B --> B3[];
 
 C --> C1[Revisar prioridades con el Product Owner];
 C --> C2[Seleccionar historias de usuario para el Sprint];
