@@ -41,7 +41,7 @@ Modificar el backlog y priorizar historias de usuario según los aprendizajes de
 
 ```mermaid
 graph TD;
-A[Planificación del Sprint] --> B[Realizar la reunión de planificación del Sprint];
+A[Revisión y Cierre del Sprint] --> B[Realizar la Revisión del Sprint];
 A --> C[Definir el objetivo del Sprint y seleccionar historias de usuario];
 A --> D[Asignar tareas y estimarlas utilizando técnicas como Planning Poker];
 A --> E[Desglosar historias de usuario en tareas más pequeñas];
